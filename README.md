@@ -24,19 +24,19 @@ I prefer tools that balance developer experience with performance:
 
 - **[Sistem SPI](https://github.com/muhf-ahri/Sistem-SPI)**  
   Web-based internal supervision system for managing monitoring and reporting workflows.  
-  *Laravel, PHP, Blade, Bootstrap, MySQL*
+  *Laravel-13, PHP, Blade, Bootstrap, MySQL*
 
 - **[Inventory Barang](https://github.com/muhf-ahri/Inventory-Barang)**  
   Management application for tracking products, categories, stock movements, and generating reports.  
-  *Laravel, PHP, Bootstrap, MySQL*
+  *Laravel-12, PHP, Bootstrap, MySQL*
 
 - **[Web-NeedBuy2](https://github.com/muhf-ahri/Web-NeedBuy2)**  
   E-commerce marketplace prototype focused on streamlined product management and user interaction.  
-  *TypeScript, React, Vite*
+  *TypeScript, React, Vite, TailwindCSS*
 
 - **[Web-Absensi](https://github.com/muhf-ahri/Web-Absensi)**  
   Lightweight web application for managing daily attendance and user records.  
-  *JavaScript, HTML/CSS*
+  *JavaScript, React, Vite, TailwindCSS, MySQL, Express.js*
 
 ---
 
