@@ -1,4 +1,4 @@
-# Fahri
+# Fahri Muhammadani
 **Software Engineering Student & Web Developer**
 
 Building practical, user-centric web applications. I focus on writing clean code, designing intuitive interfaces, and creating systems that actually solve real problems.
